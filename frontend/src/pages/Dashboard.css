@@ -1,0 +1,135 @@
+.enrolled-courses {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enrolled-card {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  align-items: center;
+}
+
+.enrolled-card:hover {
+  transform: translateX(4px);
+}
+
+.enrolled-thumbnail {
+  width: 120px;
+  height: 80px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--bg-tertiary);
+}
+
+.enrolled-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.enrolled-thumb-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+
+.enrolled-info {
+  flex: 1;
+}
+
+.enrolled-info h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.enrolled-info p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-tertiary);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 3px;
+  transition: width var(--transition-normal);
+}
+
+.progress-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  display: block;
+}
+
+/* Instructor Styles */
+.instructor-course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.instructor-course-card {
+  padding: 20px;
+}
+
+.instructor-course-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.instructor-course-card .card-meta-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.instructor-course-card .card-meta-row span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.status-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.course-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .enrolled-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .enrolled-thumbnail {
+    width: 100%;
+    height: 140px;
+  }
+  .instructor-course-grid {
+    grid-template-columns: 1fr;
+  }
+}
